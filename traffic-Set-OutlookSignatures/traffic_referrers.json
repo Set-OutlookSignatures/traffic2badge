@@ -1,18 +1,18 @@
 [
   {
     "referrer": "Google",
-    "count": 72,
-    "uniques": 57
+    "count": 68,
+    "uniques": 54
   },
   {
     "referrer": "reddit.com",
-    "count": 54,
-    "uniques": 47
+    "count": 48,
+    "uniques": 41
   },
   {
     "referrer": "github.com",
-    "count": 24,
-    "uniques": 20
+    "count": 23,
+    "uniques": 19
   },
   {
     "referrer": "Bing",
@@ -25,28 +25,28 @@
     "uniques": 4
   },
   {
-    "referrer": "yandex.ru",
-    "count": 4,
-    "uniques": 2
-  },
-  {
     "referrer": "planner.cloud.microsoft",
     "count": 3,
     "uniques": 1
   },
   {
-    "referrer": "interoperable-europe.ec.europa.eu",
-    "count": 2,
-    "uniques": 2
-  },
-  {
-    "referrer": "search.brave.com",
+    "referrer": "yandex.ru",
     "count": 2,
     "uniques": 2
   },
   {
     "referrer": "assistant.kagi.com",
     "count": 2,
+    "uniques": 1
+  },
+  {
+    "referrer": "DuckDuckGo",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "referrer": "bookstack.autosecurite.be",
+    "count": 1,
     "uniques": 1
   }
 ]
