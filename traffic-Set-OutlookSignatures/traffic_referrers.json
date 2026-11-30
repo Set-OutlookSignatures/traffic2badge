@@ -1,13 +1,13 @@
 [
   {
     "referrer": "Google",
-    "count": 68,
-    "uniques": 54
+    "count": 67,
+    "uniques": 53
   },
   {
     "referrer": "reddit.com",
-    "count": 48,
-    "uniques": 41
+    "count": 45,
+    "uniques": 38
   },
   {
     "referrer": "github.com",
@@ -30,11 +30,6 @@
     "uniques": 1
   },
   {
-    "referrer": "yandex.ru",
-    "count": 2,
-    "uniques": 2
-  },
-  {
     "referrer": "assistant.kagi.com",
     "count": 2,
     "uniques": 1
@@ -46,6 +41,11 @@
   },
   {
     "referrer": "bookstack.autosecurite.be",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "referrer": "community.spiceworks.com",
     "count": 1,
     "uniques": 1
   }
