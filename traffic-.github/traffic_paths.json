@@ -2,8 +2,14 @@
   {
     "path": "/Set-OutlookSignatures/.github",
     "title": "Overview",
-    "count": 4,
-    "uniques": 4
+    "count": 5,
+    "uniques": 5
+  },
+  {
+    "path": "/Set-OutlookSignatures/.github/tree/main/profile",
+    "title": "/tree/main/profile",
+    "count": 3,
+    "uniques": 1
   },
   {
     "path": "/Set-OutlookSignatures/.github/blob/main/profile/README.md",
@@ -12,8 +18,8 @@
     "uniques": 1
   },
   {
-    "path": "/Set-OutlookSignatures/.github/tree/main/profile",
-    "title": "/tree/main/profile",
+    "path": "/Set-OutlookSignatures/.github/issues",
+    "title": "/issues",
     "count": 1,
     "uniques": 1
   }
