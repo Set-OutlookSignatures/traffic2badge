@@ -1,28 +1,28 @@
 [
   {
     "referrer": "Google",
-    "count": 64,
+    "count": 65,
     "uniques": 53
   },
   {
     "referrer": "reddit.com",
-    "count": 46,
-    "uniques": 39
+    "count": 53,
+    "uniques": 46
   },
   {
     "referrer": "github.com",
-    "count": 26,
-    "uniques": 19
+    "count": 25,
+    "uniques": 18
   },
   {
     "referrer": "Bing",
-    "count": 13,
-    "uniques": 11
+    "count": 19,
+    "uniques": 13
   },
   {
     "referrer": "teams.public.onecdn.static.microsoft",
-    "count": 6,
-    "uniques": 5
+    "count": 4,
+    "uniques": 3
   },
   {
     "referrer": "interoperable-europe.ec.europa.eu",
@@ -35,17 +35,17 @@
     "uniques": 1
   },
   {
-    "referrer": "assistant.kagi.com",
-    "count": 2,
-    "uniques": 1
-  },
-  {
     "referrer": "bookstack.autosecurite.be",
     "count": 1,
     "uniques": 1
   },
   {
     "referrer": "community.spiceworks.com",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "referrer": "ecosia.org",
     "count": 1,
     "uniques": 1
   }
