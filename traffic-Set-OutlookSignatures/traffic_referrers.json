@@ -1,28 +1,23 @@
 [
   {
-    "referrer": "Google",
-    "count": 65,
-    "uniques": 53
+    "referrer": "reddit.com",
+    "count": 60,
+    "uniques": 49
   },
   {
-    "referrer": "reddit.com",
-    "count": 53,
-    "uniques": 46
+    "referrer": "Google",
+    "count": 54,
+    "uniques": 48
   },
   {
     "referrer": "github.com",
-    "count": 25,
-    "uniques": 18
+    "count": 24,
+    "uniques": 15
   },
   {
     "referrer": "Bing",
     "count": 19,
-    "uniques": 13
-  },
-  {
-    "referrer": "teams.public.onecdn.static.microsoft",
-    "count": 4,
-    "uniques": 3
+    "uniques": 12
   },
   {
     "referrer": "interoperable-europe.ec.europa.eu",
@@ -32,6 +27,11 @@
   {
     "referrer": "planner.cloud.microsoft",
     "count": 3,
+    "uniques": 1
+  },
+  {
+    "referrer": "DuckDuckGo",
+    "count": 2,
     "uniques": 1
   },
   {
