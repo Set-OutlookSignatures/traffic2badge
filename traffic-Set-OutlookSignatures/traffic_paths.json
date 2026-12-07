@@ -2,8 +2,8 @@
   {
     "path": "/Set-OutlookSignatures/Set-OutlookSignatures",
     "title": "Overview",
-    "count": 342,
-    "uniques": 235
+    "count": 339,
+    "uniques": 232
   },
   {
     "path": "/Set-OutlookSignatures/Set-OutlookSignatures/tree/main/src_Set-OutlookSignatures",
@@ -32,13 +32,13 @@
   {
     "path": "/Set-OutlookSignatures/Set-OutlookSignatures/pulls",
     "title": "/pulls",
-    "count": 14,
-    "uniques": 14
+    "count": 15,
+    "uniques": 15
   },
   {
     "path": "/Set-OutlookSignatures/Set-OutlookSignatures/tree/main",
     "title": "/tree/main",
-    "count": 12,
+    "count": 13,
     "uniques": 10
   },
   {
@@ -54,9 +54,9 @@
     "uniques": 6
   },
   {
-    "path": "/Set-OutlookSignatures/Set-OutlookSignatures/discussions",
-    "title": "/discussions",
+    "path": "/Set-OutlookSignatures/Set-OutlookSignatures/issues",
+    "title": "/issues",
     "count": 6,
-    "uniques": 6
+    "uniques": 5
   }
 ]
