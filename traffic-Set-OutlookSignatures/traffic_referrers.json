@@ -2,17 +2,17 @@
   {
     "referrer": "Google",
     "count": 62,
-    "uniques": 48
+    "uniques": 47
   },
   {
     "referrer": "reddit.com",
-    "count": 60,
-    "uniques": 49
+    "count": 61,
+    "uniques": 50
   },
   {
     "referrer": "github.com",
-    "count": 21,
-    "uniques": 12
+    "count": 19,
+    "uniques": 13
   },
   {
     "referrer": "Bing",
@@ -35,17 +35,17 @@
     "uniques": 3
   },
   {
-    "referrer": "search.brave.com",
-    "count": 2,
-    "uniques": 2
-  },
-  {
     "referrer": "planner.cloud.microsoft",
     "count": 2,
     "uniques": 1
   },
   {
     "referrer": "app.freelo.io",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "referrer": "claude.ai",
     "count": 1,
     "uniques": 1
   }
