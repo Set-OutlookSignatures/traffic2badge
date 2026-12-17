@@ -5613,14 +5613,14 @@
       "uniques": 32
     },
     {
-      "timestamp": "2026-12-02T00:00:00Z",
-      "count": 67,
-      "uniques": 40
-    },
-    {
       "timestamp": "2026-12-03T00:00:00Z",
       "count": 74,
       "uniques": 35
+    },
+    {
+      "timestamp": "2026-12-02T00:00:00Z",
+      "count": 67,
+      "uniques": 40
     },
     {
       "timestamp": "2026-12-04T00:00:00Z",
