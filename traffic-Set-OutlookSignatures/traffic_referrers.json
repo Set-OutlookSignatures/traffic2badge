@@ -1,28 +1,23 @@
 [
   {
     "referrer": "Google",
-    "count": 64,
-    "uniques": 50
+    "count": 62,
+    "uniques": 51
   },
   {
     "referrer": "reddit.com",
-    "count": 64,
-    "uniques": 49
+    "count": 58,
+    "uniques": 44
   },
   {
     "referrer": "github.com",
-    "count": 17,
-    "uniques": 14
+    "count": 18,
+    "uniques": 15
   },
   {
     "referrer": "chatgpt.com",
-    "count": 9,
-    "uniques": 7
-  },
-  {
-    "referrer": "Bing",
-    "count": 9,
-    "uniques": 4
+    "count": 11,
+    "uniques": 8
   },
   {
     "referrer": "DuckDuckGo",
@@ -35,6 +30,11 @@
     "uniques": 4
   },
   {
+    "referrer": "Bing",
+    "count": 3,
+    "uniques": 3
+  },
+  {
     "referrer": "app.freelo.io",
     "count": 1,
     "uniques": 1
@@ -45,7 +45,7 @@
     "uniques": 1
   },
   {
-    "referrer": "newreleases.io",
+    "referrer": "planner.cloud.microsoft",
     "count": 1,
     "uniques": 1
   }
