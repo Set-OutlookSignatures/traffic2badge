@@ -1,18 +1,18 @@
 [
   {
     "referrer": "Google",
-    "count": 65,
-    "uniques": 55
+    "count": 68,
+    "uniques": 56
   },
   {
     "referrer": "reddit.com",
-    "count": 51,
-    "uniques": 40
+    "count": 50,
+    "uniques": 39
   },
   {
     "referrer": "github.com",
-    "count": 15,
-    "uniques": 14
+    "count": 16,
+    "uniques": 15
   },
   {
     "referrer": "chatgpt.com",
@@ -25,14 +25,19 @@
     "uniques": 5
   },
   {
-    "referrer": "DuckDuckGo",
-    "count": 4,
-    "uniques": 2
-  },
-  {
     "referrer": "Bing",
     "count": 3,
     "uniques": 3
+  },
+  {
+    "referrer": "DuckDuckGo",
+    "count": 3,
+    "uniques": 2
+  },
+  {
+    "referrer": "search.brave.com",
+    "count": 2,
+    "uniques": 2
   },
   {
     "referrer": "support.ablinger.co.at",
@@ -41,11 +46,6 @@
   },
   {
     "referrer": "app.freelo.io",
-    "count": 1,
-    "uniques": 1
-  },
-  {
-    "referrer": "claude.ai",
     "count": 1,
     "uniques": 1
   }
