@@ -1,13 +1,13 @@
 [
   {
     "referrer": "Google",
-    "count": 68,
-    "uniques": 56
+    "count": 70,
+    "uniques": 58
   },
   {
     "referrer": "reddit.com",
-    "count": 50,
-    "uniques": 39
+    "count": 51,
+    "uniques": 40
   },
   {
     "referrer": "github.com",
@@ -16,8 +16,8 @@
   },
   {
     "referrer": "chatgpt.com",
-    "count": 11,
-    "uniques": 8
+    "count": 10,
+    "uniques": 7
   },
   {
     "referrer": "interoperable-europe.ec.europa.eu",
