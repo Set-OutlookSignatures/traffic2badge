@@ -1,13 +1,13 @@
 [
   {
     "referrer": "Google",
-    "count": 70,
-    "uniques": 58
+    "count": 59,
+    "uniques": 54
   },
   {
     "referrer": "reddit.com",
-    "count": 51,
-    "uniques": 40
+    "count": 45,
+    "uniques": 36
   },
   {
     "referrer": "github.com",
@@ -20,12 +20,17 @@
     "uniques": 7
   },
   {
-    "referrer": "interoperable-europe.ec.europa.eu",
+    "referrer": "Bing",
     "count": 5,
     "uniques": 5
   },
   {
-    "referrer": "Bing",
+    "referrer": "teams.public.onecdn.static.microsoft",
+    "count": 4,
+    "uniques": 2
+  },
+  {
+    "referrer": "interoperable-europe.ec.europa.eu",
     "count": 3,
     "uniques": 3
   },
@@ -42,11 +47,6 @@
   {
     "referrer": "support.ablinger.co.at",
     "count": 2,
-    "uniques": 1
-  },
-  {
-    "referrer": "app.freelo.io",
-    "count": 1,
     "uniques": 1
   }
 ]
