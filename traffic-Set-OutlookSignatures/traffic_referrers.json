@@ -2,12 +2,12 @@
   {
     "referrer": "Google",
     "count": 59,
-    "uniques": 54
+    "uniques": 53
   },
   {
     "referrer": "reddit.com",
-    "count": 45,
-    "uniques": 36
+    "count": 41,
+    "uniques": 33
   },
   {
     "referrer": "github.com",
@@ -16,13 +16,18 @@
   },
   {
     "referrer": "chatgpt.com",
-    "count": 10,
-    "uniques": 7
+    "count": 9,
+    "uniques": 6
   },
   {
     "referrer": "Bing",
     "count": 5,
     "uniques": 5
+  },
+  {
+    "referrer": "DuckDuckGo",
+    "count": 4,
+    "uniques": 3
   },
   {
     "referrer": "teams.public.onecdn.static.microsoft",
@@ -35,18 +40,13 @@
     "uniques": 3
   },
   {
-    "referrer": "DuckDuckGo",
-    "count": 3,
-    "uniques": 2
-  },
-  {
-    "referrer": "search.brave.com",
-    "count": 2,
-    "uniques": 2
-  },
-  {
     "referrer": "support.ablinger.co.at",
     "count": 2,
+    "uniques": 1
+  },
+  {
+    "referrer": "markdownlivepreview.com",
+    "count": 1,
     "uniques": 1
   }
 ]
