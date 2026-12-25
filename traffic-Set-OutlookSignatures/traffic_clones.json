@@ -3858,9 +3858,9 @@
       "uniques": 10
     },
     {
-      "timestamp": "2026-12-10T00:00:00Z",
-      "count": 1,
-      "uniques": 1
+      "timestamp": "2026-12-11T00:00:00Z",
+      "count": 10,
+      "uniques": 4
     },
     {
       "timestamp": "2026-12-09T00:00:00Z",
@@ -3868,9 +3868,9 @@
       "uniques": 15
     },
     {
-      "timestamp": "2026-12-11T00:00:00Z",
-      "count": 10,
-      "uniques": 4
+      "timestamp": "2026-12-10T00:00:00Z",
+      "count": 1,
+      "uniques": 1
     },
     {
       "timestamp": "2026-12-12T00:00:00Z",
